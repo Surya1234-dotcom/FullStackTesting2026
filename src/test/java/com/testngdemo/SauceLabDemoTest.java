@@ -1,3 +1,5 @@
+package com.testngdemo;
+
 import java.time.Duration;
 
 import org.openqa.selenium.By;
